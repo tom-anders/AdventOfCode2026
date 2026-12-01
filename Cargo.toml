@@ -5,6 +5,10 @@ members = [
     "aoc_lib/utils",
 ]
 
+[workspace.lints.cargo]
+# Later days might use them, they're here for convenience.
+unused_workspace_dependencies = "allow"
+
 [workspace.dependencies]
 derive_more = {version = "2.0.1", features = ["full"]}
 itertools = "0.13.0"
