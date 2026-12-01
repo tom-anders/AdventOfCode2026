@@ -10,14 +10,14 @@ members = [
 unused_workspace_dependencies = "allow"
 
 [workspace.dependencies]
-derive_more = {version = "2.0.1", features = ["full"]}
-itertools = "0.13.0"
-ndarray = "0.17.1"
+derive_more = {version = "2.1.1", features = ["full"]}
+itertools = "0.15.0"
+ndarray = "0.17.2"
 num = "0.4"
-parse-display = "0.10.0"
-priority-queue = "2.1"
-rayon = "1.10"
-regex = {version = "1.11", features = ["pattern"]}
-lazy-regex = "3.3.0"
-pretty_assertions = "1.4.0"
-dot-writer="0.1.3"
+parse-display = "0.11.0"
+priority-queue = "2.7"
+rayon = "1.12"
+regex = {version = "1.13", features = ["pattern"]}
+lazy-regex = "3.6.2"
+pretty_assertions = "1.4.1"
+dot-writer="0.1.4"
