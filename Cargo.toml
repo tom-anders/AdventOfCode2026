@@ -5,6 +5,9 @@ members = [
     "aoc_lib/utils",
 ]
 
+[profile.dev]
+debug = true
+
 [workspace.lints.cargo]
 # Later days might use them, they're here for convenience.
 unused_workspace_dependencies = "allow"
