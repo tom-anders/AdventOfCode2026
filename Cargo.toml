@@ -11,6 +11,8 @@ debug = true
 [workspace.lints.cargo]
 # Later days might use them, they're here for convenience.
 unused_workspace_dependencies = "allow"
+# We add common ones to each day for convenience, don't bother warning if they're not actually used.
+unused_dependencies = "allow"
 
 [workspace.dependencies]
 derive_more = {version = "2.1.1", features = ["full"]}
