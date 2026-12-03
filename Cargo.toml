@@ -2,7 +2,7 @@
 resolver = "2"
 members = [
     "aoc_lib/aoc_derive",
-    "aoc_lib/utils", "day1", "day2",
+    "aoc_lib/utils", "day1", "day2", "day3", "day4",
 ]
 
 [profile.dev]
